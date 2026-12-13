@@ -1,0 +1,32 @@
+# visual studio
+.vs/
+*.suo
+*.user
+
+# python tooling caches
+__pycache__/
+*.pyc
+
+# build output and intermediate files
+x64/
+bin/
+obj/
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.exe
+
+# release output (~20mb per release) is not versioned. cut a release with
+# tools/release.ps1 and attach publish/evo-<version>/ to a github release.
+# version.json stays the single source of release truth in git.
+publish/
+
+# local scratch and build snapshots, never versioned
+research/
+builds/
+/exceptions.txt
+
+# regenerated on every build by tools/build_seed.ps1
+source/evo/version/build_seed.h
+tools/.build_counter

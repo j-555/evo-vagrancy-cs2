@@ -1,0 +1,7 @@
+{
+  "name": "Evo",
+  "version": "1.4.0",
+  "build": 15,
+  "channel": "beta",
+  "cs2_known_builds": ["39184024.134351092353489756"]
+}

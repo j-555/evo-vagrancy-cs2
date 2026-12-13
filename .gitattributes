@@ -1,0 +1,5 @@
+# Classify C++ headers correctly in GitHub language statistics.
+*.h linguist-language=C++
+
+# Exclude embedded font data from language statistics.
+source/evo/menu/fonts/*_compressed.h linguist-generated=true

@@ -1,0 +1,47 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:vpcf54:version{326b1595-45e8-4004-aa5a-3e08655ff51f} -->
+{
+    _class = "CParticleSystemDefinition"
+    m_nBehaviorVersion = 5
+    // Box writes position AND previous position. Velocity (initializer 5)
+    // must override previous position; otherwise the behavior-v5 dispatcher
+    // skips it after the box has claimed attribute 2.
+    m_nFirstMultipleOverride_BackwardCompat = 5
+    m_nMaxParticles = 8192
+    m_nInitialParticles = 1024
+    m_BoundingBoxMin = [ -1400, -1400, -1400 ]
+    m_BoundingBoxMax = [ 1400, 1400, 1400 ]
+    m_ConstantColor = [ 255, 255, 255, 255 ]
+    m_flMaxDrawDistance = 8192.0
+    m_Emitters = [ {
+        _class = "C_OP_ContinuousEmitter"
+        m_flEmitRate = { m_nType = "PF_TYPE_CONTROL_POINT_COMPONENT" m_nMapType = "PF_MAP_TYPE_DIRECT"
+            m_nControlPoint = 1 m_nVectorComponent = 0 m_flMultFactor = 1.0 }
+    } ]
+    m_Initializers = [
+        { _class = "C_INIT_CreateWithinBox" m_nControlPointNumber = 0 m_bLocalSpace = false
+          m_vecMin = [ -1024, -1024, -1024 ] m_vecMax = [ 1024, 1024, 1024 ] },
+        { _class = "C_INIT_InitFloat" m_nOutputField = 1
+          m_InputValue = { m_nType = "PF_TYPE_RANDOM_UNIFORM" m_flRandomMin = 12.0 m_flRandomMax = 18.0 m_nRandomMode = "PF_RANDOM_MODE_CONSTANT" } },
+        { _class = "C_INIT_InitFloat" m_nOutputField = 3
+          m_InputValue = { m_nType = "PF_TYPE_RANDOM_UNIFORM" m_flRandomMin = 1.2 m_flRandomMax = 3.0 m_nRandomMode = "PF_RANDOM_MODE_CONSTANT" } },
+        { _class = "C_INIT_InitFloat" m_nOutputField = 7
+          m_InputValue = { m_nType = "PF_TYPE_RANDOM_UNIFORM" m_flRandomMin = 0.5 m_flRandomMax = 0.85 m_nRandomMode = "PF_RANDOM_MODE_CONSTANT" } },
+        { _class = "C_INIT_InitFloat" m_nOutputField = 10
+          m_InputValue = { m_nType = "PF_TYPE_LITERAL" m_flLiteralValue = 0.12 } },
+        { _class = "C_INIT_VelocityRandom" m_nControlPointNumber = 0
+          m_fSpeedMin = 0.0 m_fSpeedMax = 0.0
+          m_LocalCoordinateSystemSpeedMin = { m_nType = "PVEC_TYPE_LITERAL" m_vLiteralValue = [ -12, -12, -6 ] }
+          m_LocalCoordinateSystemSpeedMax = { m_nType = "PVEC_TYPE_LITERAL" m_vLiteralValue = [ 12, 12, 6 ] } }
+    ]
+    m_Operators = [
+        { _class = "C_OP_BasicMovement" m_fDrag = 0.01 },
+        { _class = "C_OP_Decay" },
+        { _class = "C_OP_FadeIn" m_flFadeInTimeMin = 0.15 m_flFadeInTimeMax = 0.2 },
+        { _class = "C_OP_FadeOutSimple" }
+    ]
+    m_Renderers = [ {
+        _class = "C_OP_RenderSprites"
+        m_vecTexturesInput = [ { m_hTexture = resource:"materials/particle/glow_square_01_edgeblur.vtex" } ]
+        m_nOutputBlendMode = "PARTICLE_OUTPUT_BLEND_MODE_ADD"
+    } ]
+}

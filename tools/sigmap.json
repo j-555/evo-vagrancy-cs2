@@ -1,0 +1,384 @@
+{
+  "_note": "Home module + required flag per patterns.h entry. Mirrors the g_entries[] registry in source/evo/utils/memory/signatures/signatures.cpp (module + required columns). Update both together. The dumper fails closed on unmapped patterns.",
+  "patterns": {
+    "PredictionBoxLayout": {"module": "client.dll", "required": false},
+    "PredictionTraceLayout": {"module": "client.dll", "required": false},
+    "PredictionMovementOrigin": {"module": "client.dll", "required": false},
+    "PredictionMovementFilter": {"module": "client.dll", "required": false},
+    "PredictionMovementMask": {"module": "client.dll", "required": false},
+    "PredictionGroundProbe": {"module": "client.dll", "required": false},
+    "PredictionGroundLift": {"module": "client.dll", "required": false},
+    "WeatherFindDefinition": {
+      "module": "particles.dll",
+      "required": false
+    },
+    "WorldDrawArray": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "WorldAggregate": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "WorldColorBuffer": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "WorldLight": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "WorldSky": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "WorldTonemap": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "HistorySceneLayout": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "HistoryFrameCacheLayout": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "HistoryMeshCacheLayout": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "AimHitboxGroupLayout": {
+      "module": "animationsystem.dll",
+      "required": false
+    },
+    "HistoryUploadBoundary": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "KillParticleTint": {
+      "module": "client.dll",
+      "required": false
+    },
+    "KillParticleManager": {
+      "module": "client.dll",
+      "required": false
+    },
+    "KillParticleCreate": {
+      "module": "client.dll",
+      "required": false
+    },
+    "KillParticleControl": {
+      "module": "client.dll",
+      "required": false
+    },
+    "KillParticleDestroy": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SetTypeKV3": {
+      "module": "tier0.dll",
+      "required": false
+    },
+    "InputPointer": {
+      "module": "client.dll",
+      "required": true
+    },
+    "InputPointerLegacy": {
+      "module": "client.dll",
+      "required": true
+    },
+    "LocalPlayerController": {
+      "module": "client.dll",
+      "required": true
+    },
+    "GetLocalPawn": {
+      "module": "client.dll",
+      "required": false
+    },
+    "FrameStageNotify": {
+      "module": "client.dll",
+      "required": true
+    },
+    "GetBaseEntity": {
+      "module": "client.dll",
+      "required": true
+    },
+    "ViewMatrix": {
+      "module": "client.dll",
+      "required": false
+    },
+    "GetMatrixForView": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AgentSetModel": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AgentPrecache": {
+      "module": "resourcesystem.dll",
+      "required": false
+    },
+    "ItemSystem": {
+      "module": "client.dll",
+      "required": false
+    },
+    "WeaponUpdateCompositeMaterial": {
+      "module": "client.dll",
+      "required": false
+    },
+    "WeaponUpdateSkin": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SetAttributeValueByNameCall": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RegenerateSkins": {
+      "module": "client.dll",
+      "required": false
+    },
+    "FindHudElement": {
+      "module": "client.dll",
+      "required": false
+    },
+    "ClearHudWeapon": {
+      "module": "client.dll",
+      "required": false
+    },
+    "BuildModernSkin": {
+      "module": "client.dll",
+      "required": false
+    },
+    "GloveCreatePaintKit": {
+      "module": "client.dll",
+      "required": false
+    },
+    "InventoryManagerGetCall": {
+      "module": "client.dll",
+      "required": false
+    },
+    "GetItemInLoadout": {
+      "module": "client.dll",
+      "required": false
+    },
+    "PlayerSetBodyGroupCall": {
+      "module": "client.dll",
+      "required": false
+    },
+    "UpdateBodyGroupChoiceCall": {
+      "module": "client.dll",
+      "required": false
+    },
+    "KnifeUpdateSubclass": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AddKeyChainEntity": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SetMeshGroupMask": {
+      "module": "client.dll",
+      "required": false
+    },
+    "FindHudKeychainAddon": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RemoveHudKeychainAddon": {
+      "module": "client.dll",
+      "required": false
+    },
+    "CreatePreviewItem": {
+      "module": "client.dll",
+      "required": false
+    },
+    "DecodePreviewString": {
+      "module": "client.dll",
+      "required": false
+    },
+    "PreviewStickerInModelPanel": {
+      "module": "client.dll",
+      "required": false
+    },
+    "ReleaseCompositeMaterials": {
+      "module": "client.dll",
+      "required": false
+    },
+    "UiEnginePointer": {
+      "module": "client.dll",
+      "required": false
+    },
+    "MainMenuPanelPointer": {
+      "module": "client.dll",
+      "required": false
+    },
+    "HudPanelPointer": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RunPanoramaScript": {
+      "module": "panorama.dll",
+      "required": false
+    },
+    "PanoramaCreateRenderTargets": {
+      "module": "panorama.dll",
+      "required": false
+    },
+    "PanoramaAcquireLayerRt": {
+      "module": "panorama.dll",
+      "required": false
+    },
+    "TextureManagerGetResourceView": {
+      "module": "rendersystemdx11.dll",
+      "required": false
+    },
+    "PreviewPlayerConstructor": {
+      "module": "client.dll",
+      "required": false
+    },
+    "PreviewPlayerConstructorFallback": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RasteriseSvg": {
+      "module": "panorama.dll",
+      "required": false
+    },
+    "RenderWeaponUpdateSkin": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RenderWeaponUpdateCompositeMaterial": {
+      "module": "client.dll",
+      "required": false
+    },
+    "GloveEconChangedCallback": {
+      "module": "client.dll",
+      "required": false
+    },
+    "RenderGloveCreatePaintKit": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AnimatableDrawArray": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "AnimatableGeneratePrimitives": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "SceneGeneratePrimitivesBatch": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "SceneGeneratePrimitivesBase": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "ChamsRenderLayer": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "ChamsFlushBatch": {
+      "module": "scenesystem.dll",
+      "required": false
+    },
+    "MaterialSystemCreateFromKV3": {
+      "module": "materialsystem2.dll",
+      "required": false
+    },
+    "AimCreateMove": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimCommandManager": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimCommandLayout": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimHistoryLayout": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimRewindLayout": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimHitboxList": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimBoneCount": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimBoneStorage": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimPhysicsWorld": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimTraceShape": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimClipHitboxes": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimTraceFilter": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SpreadGetInaccuracy": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SpreadTickAngles": {
+      "module": "client.dll",
+      "required": false
+    },
+    "SpreadCalcSite": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimBoneIndex": {
+      "module": "client.dll",
+      "required": false
+    },
+    "AimSetViewAngles": {
+      "module": "client.dll",
+      "feature": "backtrack"
+    },
+    "MoveCreateStep": {
+      "module": "client.dll",
+      "required": false,
+      "feature": "movement"
+    },
+    "MoveAppendStep": {
+      "module": "client.dll",
+      "required": false,
+      "feature": "movement"
+    },
+    "MoveJumpSpeedScale": {
+      "module": "client.dll",
+      "required": false,
+      "feature": "movement"
+    },
+    "MoveStepLayout": {
+      "module": "client.dll",
+      "required": false,
+      "feature": "movement"
+    }
+  }
+}

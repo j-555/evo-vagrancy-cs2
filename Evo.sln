@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Evo", "Evo.vcxproj", "{A54D1E1A-2ED4-4B62-928F-7D83B5EC8D12}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "EvoLauncher", "EvoLauncher.vcxproj", "{20C3123F-8E45-4CE7-961B-44BB89904351}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "EvoProxy", "EvoProxy.vcxproj", "{7E9A4B21-5C3D-4F8A-9E6B-1A2C3D4E5F60}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "EvoCmd", "EvoCmd.vcxproj", "{4B7A2C91-6D3E-4F58-9A10-2C8E7B51D4F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A54D1E1A-2ED4-4B62-928F-7D83B5EC8D12}.Debug|x64.ActiveCfg = Debug|x64
+		{A54D1E1A-2ED4-4B62-928F-7D83B5EC8D12}.Debug|x64.Build.0 = Debug|x64
+		{A54D1E1A-2ED4-4B62-928F-7D83B5EC8D12}.Release|x64.ActiveCfg = Release|x64
+		{A54D1E1A-2ED4-4B62-928F-7D83B5EC8D12}.Release|x64.Build.0 = Release|x64
+		{20C3123F-8E45-4CE7-961B-44BB89904351}.Debug|x64.ActiveCfg = Debug|x64
+		{20C3123F-8E45-4CE7-961B-44BB89904351}.Debug|x64.Build.0 = Debug|x64
+		{20C3123F-8E45-4CE7-961B-44BB89904351}.Release|x64.ActiveCfg = Release|x64
+		{20C3123F-8E45-4CE7-961B-44BB89904351}.Release|x64.Build.0 = Release|x64
+		{7E9A4B21-5C3D-4F8A-9E6B-1A2C3D4E5F60}.Debug|x64.ActiveCfg = Debug|x64
+		{7E9A4B21-5C3D-4F8A-9E6B-1A2C3D4E5F60}.Debug|x64.Build.0 = Debug|x64
+		{7E9A4B21-5C3D-4F8A-9E6B-1A2C3D4E5F60}.Release|x64.ActiveCfg = Release|x64
+		{7E9A4B21-5C3D-4F8A-9E6B-1A2C3D4E5F60}.Release|x64.Build.0 = Release|x64
+		{4B7A2C91-6D3E-4F58-9A10-2C8E7B51D4F0}.Debug|x64.ActiveCfg = Debug|x64
+		{4B7A2C91-6D3E-4F58-9A10-2C8E7B51D4F0}.Debug|x64.Build.0 = Debug|x64
+		{4B7A2C91-6D3E-4F58-9A10-2C8E7B51D4F0}.Release|x64.ActiveCfg = Release|x64
+		{4B7A2C91-6D3E-4F58-9A10-2C8E7B51D4F0}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C7C82094-668B-4B8A-A46D-F2A69AE51426}
+	EndGlobalSection
+EndGlobal
